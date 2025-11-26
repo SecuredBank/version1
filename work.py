@@ -1,6 +1,8 @@
 import numpy as np
 import matplotlib.pyplot as plt
 
+import utils.transport
+import utils.session
 # given values
 Ym = 5
 w = 100 * np.pi
